@@ -1,5 +1,3 @@
-[TOC]
-
 ## StringExtensions.FromBase64(base64EncodedText, encoding)
 
 Converts Base64 encoded text back into a regular string.
