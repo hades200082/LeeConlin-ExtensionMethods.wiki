@@ -1,7 +1,3 @@
-# BoolExtensions
-
-[toc]
-
 ## BoolExtensions.ToYesNo(val)
 
 Converts true/false to Yes/No
