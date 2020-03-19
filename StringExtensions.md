@@ -1,4 +1,4 @@
-[toc]
+[TOC]
 
 ## StringExtensions.FromBase64(base64EncodedText, encoding)
 
