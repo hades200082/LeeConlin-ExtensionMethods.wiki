@@ -1,7 +1,3 @@
-# DateTimeExtensions
-
-[toc]
-
 ## DateTimeExtensions.Between(dateTimeToTest, d1, d2)
 
 Is the dateTimeToTest between the other dates
