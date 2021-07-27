@@ -13,7 +13,7 @@ Reverses Base64 encoding, returning the original, unencoded string.
 
 ## StringExtensions.IsTruthy(text)
 
-Attempts to discern truethyness from a string
+Attempts to discern truthiness from a string
 
 | Name | Description         |
 | ---- | ------------------- |
